@@ -47,4 +47,8 @@ A Pico W with the main.py + pico_utils.py can use the remote programming made po
     `"beetle" : (145,"GET_PRES")`
 `}`
 
+# Misc for Test beam
+How do you create software that runs on startup of a computer? (Ubuntu):
+> Look into Dev!
+
 
