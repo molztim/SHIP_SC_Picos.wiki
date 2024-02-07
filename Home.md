@@ -21,3 +21,30 @@ If you want to install the system on a Pico W with out the main.py, you need to 
 A Pico W with the main.py + pico_utils.py can use the remote programming made possible in extensive work in said file. Note, that both files are required to be on the Pico W and you need a stable internet connection. The python file to upload the content of a folder designated in the file is uploadtest.py. Please do not touch main.py and pico_utils.py if not necessary. Messing with these files will at some point in time break the remote programming.
 
 
+#IPs
+Glowworms / SIPM Power #1-#8: 10.42.0.125 - 10.42.0.132
+Spider: 10.42.0.140
+Dragonfly / Tilt Sensor: 10.42.0.141
+Laser1 : 10.42.0.142
+Laser2: 10.42.0.143
+Env / Environment : 10.42.0.144
+Beetle / Scintillator Pressure Sensor: 10.42.0.145
+
+`ips_cern = {`
+    `"gw1" : (125,"GET_VOUT"),`
+    `"gw2" : (126,"GET_VOUT"),`
+    `"gw3" : (127,"GET_VOUT"),`
+    `"gw4" : (128,"GET_VOUT"),`
+    `"gw5" : (129,"GET_VOUT"),`
+    `"gw6" : (130,"GET_VOUT"),`
+    `"gw7" : (131,"GET_VOUT"),`
+    `"gw8" : (132,"GET_VOUT"),`
+    `"spider" : (140,"GET_HDIST"),`
+    `"dragonfly" : (141,"GET_ANGLE"),`
+    `"laser1" : (142,"GET_DIST"),`
+    `"laser2" : (143,"GET_DIST"),`
+    `"env" : (144,"GET_TEMP"),`
+    `"beetle" : (145,"GET_PRES")`
+`}`
+
+
