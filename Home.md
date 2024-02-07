@@ -22,13 +22,13 @@ A Pico W with the main.py + pico_utils.py can use the remote programming made po
 
 
 #IPs
-Glowworms / SIPM Power #1-#8: 10.42.0.125 - 10.42.0.132
-Spider: 10.42.0.140
-Dragonfly / Tilt Sensor: 10.42.0.141
-Laser1 : 10.42.0.142
-Laser2: 10.42.0.143
-Env / Environment : 10.42.0.144
-Beetle / Scintillator Pressure Sensor: 10.42.0.145
+* Glowworms / SIPM Power #1-#8: 10.42.0.125 - 10.42.0.132
+* Spider: 10.42.0.140
+* Dragonfly / Tilt Sensor: 10.42.0.141
+* Laser1 : 10.42.0.142
+* Laser2: 10.42.0.143
+* Env / Environment : 10.42.0.144
+* Beetle / Scintillator Pressure Sensor: 10.42.0.145
 
 `ips_cern = {`
     `"gw1" : (125,"GET_VOUT"),`
