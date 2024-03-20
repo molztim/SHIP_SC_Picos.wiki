@@ -61,7 +61,7 @@ How do you create software that runs on startup of a computer? (Ubuntu):
 If you whish to download the data form the slow control:
 1. Fetch your lxplus username and password
 2. Open a terminal. Use: `ssh -L 8086:194.12.159.165:8086 your_username@lxplus.cern.ch` 
-3. Download "influxdownload.py" from the Misc folder in here
+3. Download this [file](https://github.com/molztim/SHIP_SC_Picos/blob/main/influxdb/influxdownload.py).
 4. Use the file while keeping the terminal alive.
 
 
