@@ -51,4 +51,17 @@ A Pico W with the main.py + pico_utils.py can use the remote programming made po
 How do you create software that runs on startup of a computer? (Ubuntu):
 > Look into Dev!
 
+# Access from outside
+
+1. Fetch your lxplus username and password
+2. Open a terminal. Use: `ssh -L 1492:194.12.159.165:1492 your_username@lxplus.cern.ch` 
+3. Open a new window with Ctrl+Shift+T ans use: ssh -L 3000:194.12.159.165:3000 your_username@lxplus.cern.ch
+4. Access the slow control by: localhost:1492
+
+If you whish to download the data form the slow control:
+1. Fetch your lxplus username and password
+2. Open a terminal. Use: `ssh -L 8086:194.12.159.165:8086 your_username@lxplus.cern.ch` 
+3. Download "influxdownload.py" from the Misc folder in here
+4. Use the file while keeping the terminal alive.
+
 
