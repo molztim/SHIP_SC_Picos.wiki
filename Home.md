@@ -18,7 +18,7 @@ There are two ways of installing the system:
 ### Fresh Pico W
 If you want to install the system on a Pico W with out the main.py, you need to upload all files from 'mainstay' and from the sensor of choice. You copy all files from these folders into the root of the Pico W. Do not save tehm in folders of any kind. Just copy+paste them directly onto your Pico W. Check afterward the IP addresses!
 ### Pico W with main.py
-A Pico W with the main.py + pico_utils.py can use the remote programming made possible in extensive work in said file. Note, that both files are required to be on the Pico W and you need a stable internet connection. The python file to upload the content of a folder designated in the file is uploadtest.py. Please do not touch main.py and pico_utils.py if not necessary. Messing with these files will at some point in time break the remote programming.
+A Pico W with the main.py + pico_utils.py can use the remote programming made possible in extensive work in said file. Note, that both files are required to be on the Pico W. For using the extensive WiFi capabilities, one must ensure a stable WiFi which includes the Pico W and your device. This network does not require an internet connection (this is even suggested). The Python file to upload the content of a folder designated in the file is uploadtest.py. Please do not touch main.py and pico_utils.py if not necessary. Messing with these files will at some point in time break the remote programming.
 
 
 # IPs
@@ -27,7 +27,7 @@ A Pico W with the main.py + pico_utils.py can use the remote programming made po
 * Dragonfly / Tilt Sensor: 10.42.0.141
 * Laser 1 Horizontal: 10.42.0.142
 * Laser 2 Vertical: 10.42.0.143
-* Env / Environment : 10.42.0.144
+* Env / Environment: 10.42.0.144
 * Beetle / Scintillator Pressure Sensor: 10.42.0.145
 
 `ips_cern = {`
